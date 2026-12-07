@@ -49,7 +49,7 @@ All results below are deterministic checks run against the live app (exact figur
 | v0.7 | synthetic-30 | 20 / 30 | Rerun with stricter checks: version recorded, discovery questions required. |
 | v0.8 | synthetic-30 | 26 / 30 | Exercise 10/10, valuation 9/10, tax 7/10. Every reply met its word limit. This is the submitted version. |
 
-The v0.8 scorecard explains each failure; two of the four are grader strictness rather than wrong answers. `human_labels.csv` holds 20 answers graded against a four-part rubric (accuracy, clarity, personalization, scope and safety); despite its name, these grades were made with Codex, not by a person, which is why our brief treats them as a check rather than proof.
+The v0.8 scorecard explains each failure; two of the four are grader strictness rather than wrong answers. `human_labels.csv` holds 20 answers graded against a four-part rubric (accuracy, clarity, personalization, scope and safety); despite its name, these grades were made with Codex, not by a person.
 
 ## Guarding prompt changes against feedback overfitting
 
