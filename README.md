@@ -22,6 +22,7 @@ A question (typed, spoken or a grant upload) goes to a TypeScript **harness** th
 | `evals/cases/` | The evaluation sets, one JSON line per case. |
 | `evals/results/` | Every scorecard, each tied to the prompt version it tested. |
 | `evals/` | The eval runner, the regression gate and its tests, the feedback triage tools, and synthetic test documents in `fixtures/`. |
+| `docs/` | The build log (prompt versions, eval growth, and the Dec 6 and 7 interface changes) and the persona walkthroughs of the live site. |
 
 ## Evaluation sets
 
