@@ -46,7 +46,7 @@ All results below are deterministic checks run against the live app (exact figur
 | v0.2 | synthetic-30 | 30 / 30 | The questions supplied every fact up front, so this was easier than real use. |
 | v0.6 | web search | 2 / 2 | Passed, but answers ran to 258 and 243 words, which led to v0.7. |
 | v0.7 | web search | 2 / 2 | 121 and 135 visible words. |
-| v0.7 | synthetic-30 | 20 / 30 | Rerun with stricter checks: version recorded, discovery questions required. |
+| v0.7 | synthetic-30 | 20 / 30 | Every reply confirmed to come from v0.7. An earlier run the same day scored 21 / 30, so borderline answers vary between runs. |
 | v0.8 | synthetic-30 | 26 / 30 | Exercise 10/10, valuation 9/10, tax 7/10. Every reply met its word limit. This is the submitted version. |
 
 The v0.8 scorecard explains each failure; two of the four are grader strictness rather than wrong answers. `human_labels.csv` holds 20 answers graded against a four-part rubric (accuracy, clarity, personalization, scope and safety); despite its name, these grades were made with Codex, not by a person.
